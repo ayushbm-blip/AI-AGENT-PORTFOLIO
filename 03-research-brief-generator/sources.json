@@ -1,0 +1,37 @@
+{
+  "topic": "India's AI market",
+  "sources": [
+    {"id": "fbi", "name": "Fortune Business Insights", "title": "India Artificial Intelligence Market Size, Share & Industry Analysis", "url": "https://www.fortunebusinessinsights.com/india-artificial-intelligence-market-113969", "retrieved": "2026-12-05", "method": "Full page fetched; quotes confirmed in page text and search excerpt"},
+    {"id": "imarc", "name": "IMARC Group", "title": "India Generative AI Market Size, Share, Trends and Forecast 2026-2034", "url": "https://www.imarcgroup.com/india-generative-ai-market", "retrieved": "2026-12-05", "method": "Full page fetched; the 2024 all-AI figure comes from the same page's text excerpt"},
+    {"id": "ken", "name": "Ken Research", "title": "India Artificial Intelligence (AI) Market Size, Share & Forecast 2026-2031", "url": "https://www.kenresearch.com/industry-reports/india-ai-market.md", "retrieved": "2026-12-05", "method": "Search-result excerpt only; page not opened in full"},
+    {"id": "bcg", "name": "BCG (reported by MIT Sloan Management Review India)", "title": "India's AI Market to Triple to $17 billion by 2027", "url": "https://www.mitsloanme.com/?p=7266", "retrieved": "2026-12-05", "method": "Search-result excerpt only; BCG's original report not opened"}
+  ],
+  "claims": [
+    {"id": "f1", "source": "fbi", "label": "India AI market, 2024", "display": "USD 9.51 billion", "match": "USD 9.51 billion in 2024", "value": 9.51, "year": 2024, "kind": "size", "quote": "India artificial intelligence market size was valued at USD 9.51 billion in 2024."},
+    {"id": "f2", "source": "fbi", "label": "India AI market, 2025", "display": "USD 13.05 billion", "match": "USD 13.05 billion in 2025", "value": 13.05, "year": 2025, "kind": "size", "quote": "The market is projected to grow from USD 13.05 billion in 2025 to USD 130.63 billion by 2032, exhibiting a CAGR of 39.00% over the forecast period."},
+    {"id": "f3", "source": "fbi", "label": "India AI market, 2032 forecast", "display": "USD 130.63 billion", "match": "USD 130.63 billion by 2032", "value": 130.63, "year": 2032, "kind": "size", "quote": "The market is projected to grow from USD 13.05 billion in 2025 to USD 130.63 billion by 2032, exhibiting a CAGR of 39.00% over the forecast period."},
+    {"id": "f4", "source": "fbi", "label": "Forecast CAGR, 2025-2032", "display": "39.00%", "match": "CAGR of 39.00%", "value": 39.0, "kind": "cagr", "quote": "The market is projected to grow from USD 13.05 billion in 2025 to USD 130.63 billion by 2032, exhibiting a CAGR of 39.00% over the forecast period."},
+    {"id": "f5", "source": "fbi", "label": "Software share of 2024 market", "display": "48.8%", "match": "around 48.8%", "value": 48.8, "kind": "share", "quote": "software accounted for around 48.8% of the India artificial intelligence market in 2024."},
+    {"id": "g4", "source": "imarc", "label": "India AI market, 2024", "display": "USD 1,251.8 million", "match": "USD 1,251.8 Million in 2024", "value": 1.2518, "year": 2024, "kind": "size", "quote": "the artificial intelligence market in India was valued at USD 1,251.8 Million in 2024."},
+    {"id": "g1", "source": "imarc", "label": "India generative AI market, 2025", "display": "USD 1.5 billion", "match": "USD 1.5 Billion in 2025", "value": 1.5, "year": 2025, "kind": "size", "quote": "The India generative AI market size reached USD 1.5 Billion in 2025."},
+    {"id": "g2", "source": "imarc", "label": "India generative AI market, 2034 forecast", "display": "USD 6.2 billion", "match": "USD 6.2 Billion by 2034", "value": 6.2, "year": 2034, "kind": "size", "quote": "IMARC Group expects the market to reach USD 6.2 Billion by 2034, exhibiting a growth rate (CAGR) of 14.59% during 2026-2034."},
+    {"id": "g3", "source": "imarc", "label": "Generative AI CAGR, 2026-2034", "display": "14.59%", "match": "(CAGR) of 14.59%", "value": 14.59, "kind": "cagr", "quote": "IMARC Group expects the market to reach USD 6.2 Billion by 2034, exhibiting a growth rate (CAGR) of 14.59% during 2026-2034."},
+    {"id": "k1", "source": "ken", "label": "India AI market, 2025", "display": "USD 10.2 billion", "match": "USD 10,200 million in 2025", "value": 10.2, "year": 2025, "kind": "size", "quote": "The India Artificial Intelligence (AI) Market is projected to expand from USD 10,200 million in 2025 to USD 38,910 million by 2031, representing a 25.00% forecast CAGR."},
+    {"id": "k2", "source": "ken", "label": "India AI market, 2031 forecast", "display": "USD 38.91 billion", "match": "USD 38,910 million by 2031", "value": 38.91, "year": 2031, "kind": "size", "quote": "The India Artificial Intelligence (AI) Market is projected to expand from USD 10,200 million in 2025 to USD 38,910 million by 2031, representing a 25.00% forecast CAGR."},
+    {"id": "k3", "source": "ken", "label": "Forecast CAGR, 2025-2031", "display": "25.00%", "match": "a 25.00% forecast CAGR", "value": 25.0, "kind": "cagr", "quote": "The India Artificial Intelligence (AI) Market is projected to expand from USD 10,200 million in 2025 to USD 38,910 million by 2031, representing a 25.00% forecast CAGR."},
+    {"id": "b1", "source": "bcg", "label": "India domestic AI market, 2027 forecast", "display": "USD 17 billion", "match": "$17 billion by 2027", "value": 17.0, "year": 2027, "kind": "size", "quote": "India's domestic artificial intelligence (AI) market is poised to more than triple to $17 billion by 2027, according to a new report from the Boston Consulting Group (BCG)."}
+  ],
+  "blocks": [
+    {"source": "fbi", "text": "Fortune Business Insights values the market at {f1} in 2024 and {f2} in 2025, and projects {f3} by 2032, a {f4} CAGR. Software accounted for about {f5} of the 2024 market."},
+    {"source": "ken", "text": "Ken Research puts the 2025 market at {k1}, rising to {k2} by 2031, a {k3} CAGR."},
+    {"source": "bcg", "text": "BCG, as reported by MIT Sloan Management Review India, expects the domestic market to reach {b1} by 2027."},
+    {"source": "imarc", "text": "IMARC Group values all of India's AI market at {g4} in 2024. Its separate generative-AI estimate is {g1} in 2025, reaching {g2} by 2034 at a {g3} CAGR."}
+  ],
+  "derived": [
+    {"id": "d1", "needs": ["f1", "g4"], "label": "2024 estimate: Fortune Business Insights divided by IMARC", "formula": "f1/g4", "fmt": "{:.1f}x"},
+    {"id": "d2", "needs": ["f2", "k1"], "label": "2025 estimate: Fortune Business Insights divided by Ken Research", "formula": "f2/k1", "fmt": "{:.2f}x"},
+    {"id": "d3", "needs": ["f2", "f3"], "label": "Fortune: CAGR implied by its own 2025 and 2032 values (7 years)", "formula": "((f3/f2)**(1/7)-1)*100", "fmt": "{:.1f}%", "stated": "f4"},
+    {"id": "d4", "needs": ["k1", "k2"], "label": "Ken Research: CAGR implied by its own 2025 and 2031 values (6 years)", "formula": "((k2/k1)**(1/6)-1)*100", "fmt": "{:.1f}%", "stated": "k3"},
+    {"id": "d5", "needs": ["g1", "g2"], "label": "IMARC: CAGR implied by 2025 and 2034 values (9 years)", "formula": "((g2/g1)**(1/9)-1)*100", "fmt": "{:.1f}%", "stated": "g3"}
+  ]
+}
