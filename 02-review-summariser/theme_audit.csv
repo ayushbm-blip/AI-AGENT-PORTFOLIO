@@ -1,0 +1,41 @@
+n,review_id,theme,polarity_given,sentence,theme_correct,polarity_correct,note
+1,84,Room and bed,negative,I reserved my dad a room for a funeral and i have to say that it was the worst place I've ever seen!,1,1,
+2,1329,Noise,positive,Had ground floor room and it was OK quiet.,1,1,
+3,150,Staff and service,negative,"The front desk clerks ARE friendly and responsive, BUT, the rooms are very shabby and barely clean ('down there' hair on toilet seat, permanent mystery stain on sheets), the shower was cold/lukewarm (at best) and the neighborhood is less than desirable--LOTS of transients and sketchy folks wandering on property.",1,0,staff were praised; the negative part was the rooms
+4,1492,Noise,neutral,Breakfast was a trainwreck do to soccer team taking complete ownership of the breakfast area.,0,,'trainwreck' matched 'train' (noise)
+5,842,Location,negative,"Seems like a sketchy area, but I am sure once renovations are complete and the parking lots has more cars that perception will change.",1,1,
+6,151,Room and bed,positive,"Good: Room was clean Shower was good, lots of hot water Hotel is close to the strip, makes it easy to walk there",1,1,
+7,510,Room and bed,neutral,The room had no sound proof.,1,0,missed: 'no sound proof' is negative
+8,975,Facilities,positive,"Good price, free parking!",1,1,
+9,560,Staff and service,positive,The front desk people were okay but it seems like they are always in a hurry,1,0,'okay but always in a hurry' is mixed
+10,1063,Room and bed,positive,Rooms are clean.,1,1,
+11,998,Staff and service,positive,The staff was pleasant.,1,1,
+12,1374,Location,positive,The hotel was in a convenient location and had a friendly staff.,1,1,
+13,959,Room and bed,neutral,Lavender room!,1,1,
+14,833,Room and bed,neutral,"Or better yet, he'd gotten my request for connecting rooms and already blocked them for me!",1,1,
+15,194,Room and bed,neutral,"Booked two rooms,one for my son and his team mate and one for my wife myself and daughter.",1,1,
+16,1063,Facilities,neutral,"Really nothing negative EXCEPT that their internet speed is capped at 2 Mbps DL and less than 1 Mbps UL, which is inadequate for anyone on business expecting to upload or download anything.",1,0,missed: 'inadequate' internet is negative
+17,1050,Value for money,positive,Good value for money,1,1,
+18,173,Staff and service,negative,- First thing totally rude staff!!,1,1,
+19,318,Value for money,neutral,Can't beat the price.,1,0,"missed: ""can't beat the price"" is positive"
+20,1005,Value for money,positive,Worth a stay.,0,1,"'worth a stay' is a recommendation, not price"
+21,757,Staff and service,negative,"- the rooms were terrible, and the service was simply awful.",1,1,
+22,1374,Facilities,positive,"spacious lobby, comfortable beds and pillows.",1,1,
+23,1492,Breakfast and food,neutral,Breakfast was a trainwreck do to soccer team taking complete ownership of the breakfast area.,1,0,missed: 'trainwreck' is negative
+24,1306,Cleanliness,positive,"Clean, friendly, convenient",1,1,
+25,1005,Location,neutral,Try the mocha machine in the breakfast area.,0,,'breakfast area' matched 'area' (location)
+26,1476,Breakfast and food,neutral,"first trip to napa and chose hotel on location, price, parking, breakfast and free internet.",1,1,
+27,789,Facilities,negative,"It is true that you get what you pay for, the hotel staff was very friendly, but the first issue was with the AC , the hallways are like a oven, they only have 2 window AC units on each end of the hallways, when you come out of your elevator or room it is like you are getting into a sauna, ( very uncomfortable), the water pressure is very poor, it is like you take a shower with a medicine dropper and if somebody flush the toilet the water is gone until the toilet tank stop refilling, the drain in the bath tub was plug, need to call maintenance to fix it, and for last when you check in they tell you that breakfast has one type of meat in a daily basis (bacon or sausage), on my 4 days stay not even one day the meat appeared.",0,,"air conditioning, not facilities (could not confirm what matched)"
+28,115,Room and bed,positive,The room is nice and comfortable and the reception is friendly.,1,1,
+29,189,Staff and service,neutral,"Upon entry, front desk personnel greeted us and assisted with check in.",1,1,
+30,789,Value for money,negative,"It is true that you get what you pay for, the hotel staff was very friendly, but the first issue was with the AC , the hallways are like a oven, they only have 2 window AC units on each end of the hallways, when you come out of your elevator or room it is like you are getting into a sauna, ( very uncomfortable), the water pressure is very poor, it is like you take a shower with a medicine dropper and if somebody flush the toilet the water is gone until the toilet tank stop refilling, the drain in the bath tub was plug, need to call maintenance to fix it, and for last when you check in they tell you that breakfast has one type of meat in a daily basis (bacon or sausage), on my 4 days stay not even one day the meat appeared.",1,1,
+31,280,Cleanliness,positive,Not the best hotel but it was clean enough and comfortable enough.,1,1,
+32,477,Staff and service,neutral,Night desk clerk did not charge me for a roll away I needed for 1 night.,1,1,
+33,871,Cleanliness,negative,It the worse motel in Baton Rouge LA.it has bedbugs don't rent from them the rooms are nasty rotten mattresses in them the owner gets rude when you tell her about it the health board should be notified cause there is black mold in rm 5 along with bedbugs,1,1,
+34,689,Value for money,negative,expensive and full of roaches,1,1,
+35,1245,Value for money,neutral,This basically covered the cost of our coffee.,1,1,
+36,189,Facilities,positive,Arrival experience: Clean lobby.,1,1,
+37,870,Facilities,neutral,No parking if they are busy!,1,0,missed: 'no parking' is negative
+38,1112,Breakfast and food,positive,Breakfast was good.,1,1,
+39,1476,Facilities,neutral,"first trip to napa and chose hotel on location, price, parking, breakfast and free internet.",1,1,
+40,902,Breakfast and food,neutral,We had dinner at the Envoy which was delish and then drinks in the lounge.,1,0,missed: 'delish' is positive

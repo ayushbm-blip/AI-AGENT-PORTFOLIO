@@ -1,0 +1,23 @@
+PASS  good AI draft is used
+PASS  key is sent as a Bearer header
+PASS  a custom User-Agent is sent
+PASS  system prompt rules are sent
+PASS  review text is wrapped in <review> tags
+PASS  two worked examples are included
+PASS  unsafe AI draft rejected and template kept: promise (free night)
+PASS  unsafe AI draft rejected and template kept: refund
+PASS  unsafe AI draft rejected and template kept: digits
+PASS  unsafe AI draft rejected and template kept: link
+PASS  unsafe AI draft rejected and template kept: no thanks
+PASS  unsafe AI draft rejected and template kept: too long
+PASS  API error 500 falls back to template
+PASS  API error 401 (bad key) falls back with a clear note
+PASS  malformed API response falls back
+PASS  flagged review never reaches the AI
+PASS  no key set means template and no network call
+PASS  unreachable server falls back
+PASS  web route /draft returns an AI reply
+PASS  web route rejects an unknown review
+PASS  page shows the AI button only when a key exists
+
+21 / 21 passed (fake server; the real Groq service was NOT tested)

@@ -1,5 +1,7 @@
 # Research Brief Generator
 
+![Research brief generator page](screenshots/app.png)
+
 Produces a one-page market brief on **India's AI market** where every figure links to a cited source, and checks its own work before showing the brief.
 
 ## Problem

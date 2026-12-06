@@ -1,5 +1,7 @@
 # Workflow Automation Agent
 
+![Workflow automation agent page](screenshots/app.png)
+
 Reads a task spreadsheet, flags exceptions with eight rules, and drafts a status note for a person to review.
 
 ## Problem

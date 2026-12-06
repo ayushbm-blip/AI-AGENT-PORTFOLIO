@@ -1,0 +1,26 @@
+1. SENTIMENT (rules built and tuned on the development set only)
+   Development set (used for tuning, so optimistic): 300 reviews, 3-class accuracy 66.3% (guessing one class would give about 33%)
+   negative  precision 70%  recall 79%   (true labels -> predicted neg/mixed/pos: 76/13/7)
+   mixed     precision 60%  recall 38%   (true labels -> predicted neg/mixed/pos: 26/38/36)
+   positive  precision 66%  recall 82%   (true labels -> predicted neg/mixed/pos: 7/12/85)
+   positive-vs-negative only (ignoring mixed reviews): 80.5% correct and decided; 12.5% of them were called mixed
+
+   TEST set (never looked at while building the rules): 1200 reviews, 3-class accuracy 63.3% (guessing one class would give about 33%)
+   negative  precision 68%  recall 78%   (true labels -> predicted neg/mixed/pos: 314/59/31)
+   mixed     precision 53%  recall 31%   (true labels -> predicted neg/mixed/pos: 126/125/149)
+   positive  precision 64%  recall 81%   (true labels -> predicted neg/mixed/pos: 21/54/321)
+   positive-vs-negative only (ignoring mixed reviews): 79.4% correct and decided; 14.1% of them were called mixed
+
+2. DRAFT REPLY SAFETY (all 1,200 test reviews, drafts checked by code)
+   PASS  no promises, refunds or compensation
+   PASS  no digits (no prices, dates or room numbers)
+   PASS  under 60 words
+   PASS  starts with thanks
+   PASS  risky reviews get the cautious manager reply
+   PASS  only names themes the guest raised
+   113 of 1200 test reviews were flagged for a manager (9%); flags favour caution, so false alarms happen.
+
+3. DEMO SAMPLE (100 reviews from the test set, balanced)
+   sentiment accuracy on this sample: 65%
+   predicted: {'positive': 48, 'negative': 39, 'mixed': 13}; flagged for a manager: 12
+   Themes found (reviews mentioning each): Room and bed 71, Staff and service 53, Cleanliness 48, Breakfast and food 41, Location 40, Facilities 40, Value for money 27, Noise 22

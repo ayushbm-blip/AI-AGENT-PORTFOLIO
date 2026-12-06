@@ -1,5 +1,7 @@
 # Campus FAQ Agent
 
+![Campus FAQ agent chat page](screenshots/chat.png)
+
 ## Problem
 Students need quick answers about KJSIT, and a wrong guess about fees or admissions is worse than no answer.
 
